@@ -1136,7 +1136,7 @@ The <dfn export>emulated UA Client Hints</dfn> associated with [=environment set
 1. Let |related navigables| be the result of [=get related navigables=] with
     |environment settings|.
 
-1. For each |navigable| or |related navigables|:
+1. For each |navigable| of |related navigables|:
 
     1. Let |top-level navigable| be |navigable|'s [=navigable/top-level traversable=].
 

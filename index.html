@@ -6,7 +6,7 @@
   <link href="https://www.w3.org/StyleSheets/TR/2021/cg-draft" rel="stylesheet">
   <meta content="Bikeshed version b7db7e507, updated Mon Dec 21 19:47:47 2026 -0800" name="generator">
   <link href="https://wicg.github.io/ua-client-hints/" rel="canonical">
-  <meta content="45550a26ced90da644033628d1b57a9d68757d81" name="revision">
+  <meta content="5f7a23b0a1b7ea4c9b6a13d19dc64c49d1068416" name="revision">
   <meta content="dark light" name="color-scheme">
   <link href="https://www.w3.org/StyleSheets/TR/2021/dark.css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css">
 <style>/* Boilerplate: style-autolinks */
@@ -711,7 +711,7 @@ var[data-var-color="6"] { --var-vg: #FFBCF2; }
   <div class="head">
    <h1 class="no-ref p-name" id="title">User-Agent Client Hints</h1>
    <p id="w3c-state"><a href="https://www.w3.org/standards/types/#CG-DRAFT">Draft Community Group Report</a>,
-    <time class="dt-updated" datetime="2026-12-30">30 December 2026</time></p>
+    <time class="dt-updated" datetime="2026-12-31">31 December 2026</time></p>
    <div data-fill-with="spec-metadata">
     <dl>
      <dt>This version:
@@ -2052,7 +2052,7 @@ return <a data-link-type="dfn" href="https://w3c.github.io/webdriver/#dfn-error"
    <p>This specification defines a <a data-link-type="dfn" href="https://w3c.github.io/webappsec-permissions-policy/#policy-controlled-feature" id="ref-for-policy-controlled-feature">policy-controlled feature</a> identified by the string
 "<code><dfn class="dfn-paneled" data-dfn-type="dfn" data-export id="ch-ua-high-entropy-values">ch-ua-high-entropy-values</dfn></code>" which has a <a data-link-type="dfn" href="https://w3c.github.io/webappsec-permissions-policy/#policy-controlled-feature-default-allowlist" id="ref-for-policy-controlled-feature-default-allowlist">default allowlist</a> of
 <code>'*'</code>. This determines if a given document is allowed to return <a data-link-type="dfn" href="https://wicg.github.io/client-hints-infrastructure/#high-entropy-client-hint" id="ref-for-high-entropy-client-hint">high-entropy client hint</a> values
-via the <code class="idl"><a data-link-type="idl" href="#dom-navigatoruadata-gethighentropyvalues-hints-hints" id="ref-for-dom-navigatoruadata-gethighentropyvalues-hints-hints">getHighEntropyValues()</a></code> API.</p>
+via the <code class="idl"><a data-link-type="idl" href="#dom-navigatoruadata-gethighentropyvalues" id="ref-for-dom-navigatoruadata-gethighentropyvalues">getHighEntropyValues()</a></code> API.</p>
    <p class="note" role="note"><span class="marker">Note:</span> If a given document is not allowed to use the <code>"ch-ua-high-entropy-values"</code> feature, the
 <code>getHighEntropyValues()</code> API will continue to return the low-entropy values for convenience.</p>
    <h2 class="heading settled" data-level="7" id="security-privacy"><span class="secno">7. </span><span class="content">Security and Privacy Considerations</span><a class="self-link" href="#security-privacy"></a></h2>
@@ -3028,8 +3028,8 @@ let dfnPanelData = {
 "dom-navigatoruabrandversion-brand": {"dfnID":"dom-navigatoruabrandversion-brand","dfnText":"brand","external":false,"refSections":[{"refs":[{"id":"ref-for-dom-navigatoruabrandversion-brand"},{"id":"ref-for-dom-navigatoruabrandversion-brand①"}],"title":"4.1.2. Create brands"},{"refs":[{"id":"ref-for-dom-navigatoruabrandversion-brand②"}],"title":"4.1.4. Create a brand-version list"}],"url":"#dom-navigatoruabrandversion-brand"},
 "dom-navigatoruabrandversion-version": {"dfnID":"dom-navigatoruabrandversion-version","dfnText":"version","external":false,"refSections":[{"refs":[{"id":"ref-for-dom-navigatoruabrandversion-version"},{"id":"ref-for-dom-navigatoruabrandversion-version①"}],"title":"4.1.2. Create brands"}],"url":"#dom-navigatoruabrandversion-version"},
 "dom-navigatoruadata-brands": {"dfnID":"dom-navigatoruadata-brands","dfnText":"brands","external":false,"refSections":[{"refs":[{"id":"ref-for-dom-navigatoruadata-brands"}],"title":"4.1.5. Getters"}],"url":"#dom-navigatoruadata-brands"},
-"dom-navigatoruadata-gethighentropyvalues": {"dfnID":"dom-navigatoruadata-gethighentropyvalues","dfnText":"getHighEntropyValues","external":false,"refSections":[],"url":"#dom-navigatoruadata-gethighentropyvalues"},
-"dom-navigatoruadata-gethighentropyvalues-hints-hints": {"dfnID":"dom-navigatoruadata-gethighentropyvalues-hints-hints","dfnText":"hints","external":false,"refSections":[{"refs":[{"id":"ref-for-dom-navigatoruadata-gethighentropyvalues-hints-hints"}],"title":"6. Permissions-Policy Integration"}],"url":"#dom-navigatoruadata-gethighentropyvalues-hints-hints"},
+"dom-navigatoruadata-gethighentropyvalues": {"dfnID":"dom-navigatoruadata-gethighentropyvalues","dfnText":"getHighEntropyValues","external":false,"refSections":[{"refs":[{"id":"ref-for-dom-navigatoruadata-gethighentropyvalues"}],"title":"6. Permissions-Policy Integration"}],"url":"#dom-navigatoruadata-gethighentropyvalues"},
+"dom-navigatoruadata-gethighentropyvalues-hints-hints": {"dfnID":"dom-navigatoruadata-gethighentropyvalues-hints-hints","dfnText":"hints","external":false,"refSections":[],"url":"#dom-navigatoruadata-gethighentropyvalues-hints-hints"},
 "dom-navigatoruadata-mobile": {"dfnID":"dom-navigatoruadata-mobile","dfnText":"mobile","external":false,"refSections":[{"refs":[{"id":"ref-for-dom-navigatoruadata-mobile"}],"title":"4.1.5. Getters"}],"url":"#dom-navigatoruadata-mobile"},
 "dom-navigatoruadata-platform": {"dfnID":"dom-navigatoruadata-platform","dfnText":"platform","external":false,"refSections":[{"refs":[{"id":"ref-for-dom-navigatoruadata-platform"}],"title":"4.1.5. Getters"}],"url":"#dom-navigatoruadata-platform"},
 "dom-navigatoruadata-tojson": {"dfnID":"dom-navigatoruadata-tojson","dfnText":"toJSON","external":false,"refSections":[],"url":"#dom-navigatoruadata-tojson"},
@@ -3984,7 +3984,7 @@ let refsData = {
 "#dom-navigatoruabrandversion-brand": {"displayText":"brand","export":true,"for_":["NavigatorUABrandVersion"],"level":"","normative":true,"shortname":"ua-client-hints","spec":"ua-client-hints","status":"local","text":"brand","type":"dict-member","url":"#dom-navigatoruabrandversion-brand"},
 "#dom-navigatoruabrandversion-version": {"displayText":"version","export":true,"for_":["NavigatorUABrandVersion"],"level":"","normative":true,"shortname":"ua-client-hints","spec":"ua-client-hints","status":"local","text":"version","type":"dict-member","url":"#dom-navigatoruabrandversion-version"},
 "#dom-navigatoruadata-brands": {"displayText":"brands","export":true,"for_":["NavigatorUAData"],"level":"","normative":true,"shortname":"ua-client-hints","spec":"ua-client-hints","status":"local","text":"brands","type":"attribute","url":"#dom-navigatoruadata-brands"},
-"#dom-navigatoruadata-gethighentropyvalues-hints-hints": {"displayText":"hints","export":true,"for_":["NavigatorUAData/getHighEntropyValues(hints)"],"level":"","normative":true,"shortname":"ua-client-hints","spec":"ua-client-hints","status":"local","text":"hints","type":"argument","url":"#dom-navigatoruadata-gethighentropyvalues-hints-hints"},
+"#dom-navigatoruadata-gethighentropyvalues": {"displayText":"getHighEntropyValues(hints)","export":true,"for_":["NavigatorUAData"],"level":"","normative":true,"shortname":"ua-client-hints","spec":"ua-client-hints","status":"local","text":"getHighEntropyValues(hints)","type":"method","url":"#dom-navigatoruadata-gethighentropyvalues"},
 "#dom-navigatoruadata-mobile": {"displayText":"mobile","export":true,"for_":["NavigatorUAData"],"level":"","normative":true,"shortname":"ua-client-hints","spec":"ua-client-hints","status":"local","text":"mobile","type":"attribute","url":"#dom-navigatoruadata-mobile"},
 "#dom-navigatoruadata-platform": {"displayText":"platform","export":true,"for_":["NavigatorUAData"],"level":"","normative":true,"shortname":"ua-client-hints","spec":"ua-client-hints","status":"local","text":"platform","type":"attribute","url":"#dom-navigatoruadata-platform"},
 "#dom-uadatavalues-architecture": {"displayText":"architecture","export":true,"for_":["UADataValues"],"level":"","normative":true,"shortname":"ua-client-hints","spec":"ua-client-hints","status":"local","text":"architecture","type":"dict-member","url":"#dom-uadatavalues-architecture"},

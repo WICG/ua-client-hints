@@ -6,7 +6,7 @@
   <link href="https://www.w3.org/StyleSheets/TR/2021/cg-draft" rel="stylesheet">
   <meta content="Bikeshed version b7db7e507, updated Mon Dec 21 19:47:47 2026 -0800" name="generator">
   <link href="https://wicg.github.io/ua-client-hints/" rel="canonical">
-  <meta content="45312e17b72604ef5ba4f93b8a3c836ea7ba149e" name="revision">
+  <meta content="b6e796fbcf2697d61120213c1962c7fd7806b46c" name="revision">
   <meta content="dark light" name="color-scheme">
   <link href="https://www.w3.org/StyleSheets/TR/2021/dark.css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css">
 <style>/* Boilerplate: style-autolinks */
@@ -2008,39 +2008,43 @@ return <a data-link-type="dfn" href="https://w3c.github.io/webdriver/#dfn-error"
       <p>Let <var>emulated client hints</var> be <var>command parameters</var>["<code>clientHints</code>"].</p>
      <li data-md>
       <p>If <var>command parameters</var> <a data-link-type="dfn" href="https://infra.spec.whatwg.org/#map-exists" id="ref-for-map-exists②">contains</a> "<code>contexts</code>":</p>
-     <li data-md>
-      <p>Let <var>navigables</var> be the result of <a data-link-type="dfn" href="https://w3c.github.io/webdriver/#dfn-try" id="ref-for-dfn-try">trying</a> to
-  <a data-link-type="dfn" href="https://w3c.github.io/webdriver-bidi/#get-valid-top-level-traversables-by-ids" id="ref-for-get-valid-top-level-traversables-by-ids">get valid top-level traversables by ids</a> with
-  <var>command parameters</var>["<code>contexts</code>"].</p>
-     <li data-md>
-      <p>For each <var>navigable</var> of <var>navigables</var>:</p>
       <ol>
        <li data-md>
-        <p>If <var>emulated client hints</var> is null, <a data-link-type="dfn" href="https://infra.spec.whatwg.org/#map-remove" id="ref-for-map-remove">remove</a> <var>navigable</var>
-  <a data-link-type="dfn" href="#emulated-client-hints" id="ref-for-emulated-client-hints⑤">emulated client hints</a>’s <a data-link-type="dfn" href="#emulated-client-hints-emulated-client-hints-per-navigables" id="ref-for-emulated-client-hints-emulated-client-hints-per-navigables②">emulated client hints per navigables</a>.</p>
+        <p>Let <var>navigables</var> be the result of <a data-link-type="dfn" href="https://w3c.github.io/webdriver/#dfn-try" id="ref-for-dfn-try">trying</a> to
+<a data-link-type="dfn" href="https://w3c.github.io/webdriver-bidi/#get-valid-top-level-traversables-by-ids" id="ref-for-get-valid-top-level-traversables-by-ids">get valid top-level traversables by ids</a> with
+<var>command parameters</var>["<code>contexts</code>"].</p>
        <li data-md>
-        <p>Otherwise, <a data-link-type="dfn" href="https://infra.spec.whatwg.org/#map-set" id="ref-for-map-set">set</a> <a data-link-type="dfn" href="#emulated-client-hints" id="ref-for-emulated-client-hints⑥">emulated client hints</a>’s
-  <a data-link-type="dfn" href="#emulated-client-hints-emulated-client-hints-per-navigables" id="ref-for-emulated-client-hints-emulated-client-hints-per-navigables③">emulated client hints per navigables</a>[<var>navigable</var>] to <var>emulated client hints</var>.</p>
+        <p>For each <var>navigable</var> of <var>navigables</var>:</p>
+        <ol>
+         <li data-md>
+          <p>If <var>emulated client hints</var> is null, <a data-link-type="dfn" href="https://infra.spec.whatwg.org/#map-remove" id="ref-for-map-remove">remove</a> <var>navigable</var>
+<a data-link-type="dfn" href="#emulated-client-hints" id="ref-for-emulated-client-hints⑤">emulated client hints</a>’s <a data-link-type="dfn" href="#emulated-client-hints-emulated-client-hints-per-navigables" id="ref-for-emulated-client-hints-emulated-client-hints-per-navigables②">emulated client hints per navigables</a>.</p>
+         <li data-md>
+          <p>Otherwise, <a data-link-type="dfn" href="https://infra.spec.whatwg.org/#map-set" id="ref-for-map-set">set</a> <a data-link-type="dfn" href="#emulated-client-hints" id="ref-for-emulated-client-hints⑥">emulated client hints</a>’s
+<a data-link-type="dfn" href="#emulated-client-hints-emulated-client-hints-per-navigables" id="ref-for-emulated-client-hints-emulated-client-hints-per-navigables③">emulated client hints per navigables</a>[<var>navigable</var>] to <var>emulated client hints</var>.</p>
+        </ol>
+       <li data-md>
+        <p>Return <a data-link-type="dfn" href="https://w3c.github.io/webdriver/#dfn-success" id="ref-for-dfn-success">success</a> with data null.</p>
       </ol>
-     <li data-md>
-      <p>Return <a data-link-type="dfn" href="https://w3c.github.io/webdriver/#dfn-success" id="ref-for-dfn-success">success</a> with data null.</p>
      <li data-md>
       <p>If <var>command parameters</var> <a data-link-type="dfn" href="https://infra.spec.whatwg.org/#map-exists" id="ref-for-map-exists③">contains</a> "<code>userContexts</code>":</p>
-     <li data-md>
-      <p>Let <var>user contexts</var> be the result of <a data-link-type="dfn" href="https://w3c.github.io/webdriver/#dfn-try" id="ref-for-dfn-try①">trying</a> to <a data-link-type="dfn" href="https://w3c.github.io/webdriver-bidi/#get-valid-user-contexts" id="ref-for-get-valid-user-contexts">get valid user contexts</a>
-   with <var>command parameters</var>["<code>userContexts</code>"].</p>
-     <li data-md>
-      <p>For each <var>user context</var> of <var>user contexts</var>:</p>
       <ol>
        <li data-md>
-        <p>If <var>emulated client hints</var> is null, <a data-link-type="dfn" href="https://infra.spec.whatwg.org/#map-remove" id="ref-for-map-remove①">remove</a> <var>user context</var> from
-  <a data-link-type="dfn" href="#emulated-client-hints" id="ref-for-emulated-client-hints⑦">emulated client hints</a>’s <a data-link-type="dfn" href="#emulated-client-hints-emulated-client-hints-per-user-contexts" id="ref-for-emulated-client-hints-emulated-client-hints-per-user-contexts②">emulated client hints per user contexts</a>.</p>
+        <p>Let <var>user contexts</var> be the result of <a data-link-type="dfn" href="https://w3c.github.io/webdriver/#dfn-try" id="ref-for-dfn-try①">trying</a> to <a data-link-type="dfn" href="https://w3c.github.io/webdriver-bidi/#get-valid-user-contexts" id="ref-for-get-valid-user-contexts">get valid user contexts</a>
+with <var>command parameters</var>["<code>userContexts</code>"].</p>
        <li data-md>
-        <p>Otherwise, <a data-link-type="dfn" href="https://infra.spec.whatwg.org/#map-set" id="ref-for-map-set①">set</a> <a data-link-type="dfn" href="#emulated-client-hints" id="ref-for-emulated-client-hints⑧">emulated client hints</a>’s
- <a data-link-type="dfn" href="#emulated-client-hints-emulated-client-hints-per-user-contexts" id="ref-for-emulated-client-hints-emulated-client-hints-per-user-contexts③">emulated client hints per user contexts</a>[<var>user context</var>] to <var>emulated client hints</var>.</p>
+        <p>For each <var>user context</var> of <var>user contexts</var>:</p>
+        <ol>
+         <li data-md>
+          <p>If <var>emulated client hints</var> is null, <a data-link-type="dfn" href="https://infra.spec.whatwg.org/#map-remove" id="ref-for-map-remove①">remove</a> <var>user context</var> from
+<a data-link-type="dfn" href="#emulated-client-hints" id="ref-for-emulated-client-hints⑦">emulated client hints</a>’s <a data-link-type="dfn" href="#emulated-client-hints-emulated-client-hints-per-user-contexts" id="ref-for-emulated-client-hints-emulated-client-hints-per-user-contexts②">emulated client hints per user contexts</a>.</p>
+         <li data-md>
+          <p>Otherwise, <a data-link-type="dfn" href="https://infra.spec.whatwg.org/#map-set" id="ref-for-map-set①">set</a> <a data-link-type="dfn" href="#emulated-client-hints" id="ref-for-emulated-client-hints⑧">emulated client hints</a>’s
+<a data-link-type="dfn" href="#emulated-client-hints-emulated-client-hints-per-user-contexts" id="ref-for-emulated-client-hints-emulated-client-hints-per-user-contexts③">emulated client hints per user contexts</a>[<var>user context</var>] to <var>emulated client hints</var>.</p>
+        </ol>
+       <li data-md>
+        <p>Return <a data-link-type="dfn" href="https://w3c.github.io/webdriver/#dfn-success" id="ref-for-dfn-success①">success</a> with data null.</p>
       </ol>
-     <li data-md>
-      <p>Return <a data-link-type="dfn" href="https://w3c.github.io/webdriver/#dfn-success" id="ref-for-dfn-success①">success</a> with data null.</p>
      <li data-md>
       <p><a data-link-type="dfn" href="https://infra.spec.whatwg.org/#map-set" id="ref-for-map-set②">Set</a> <a data-link-type="dfn" href="#emulated-client-hints" id="ref-for-emulated-client-hints⑨">emulated client hints</a>’s <a data-link-type="dfn" href="#emulated-client-hints-default-emulated-client-hints" id="ref-for-emulated-client-hints-default-emulated-client-hints①">default emulated client hints</a> to
 <var>emulated client hints</var>.</p>

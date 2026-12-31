@@ -1215,7 +1215,7 @@ Permissions-Policy Integration {#permisisons-policy-integration}
 This specification defines a [=policy-controlled feature=] identified by the string
 "<code><dfn export>ch-ua-high-entropy-values</dfn></code>" which has a [=default allowlist=] of
 `'*'`. This determines if a given document is allowed to return [=high-entropy client hint=] values
-via the {{NavigatorUAData/getHighEntropyValues(hints)/hints|getHighEntropyValues()}} API.
+via the {{NavigatorUAData/getHighEntropyValues(hints)|getHighEntropyValues()}} API.
 
 Note: If a given document is not allowed to use the `"ch-ua-high-entropy-values"` feature, the
 `getHighEntropyValues()` API will continue to return the low-entropy values for convenience.

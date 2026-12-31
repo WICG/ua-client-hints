@@ -6,7 +6,7 @@
   <link href="https://www.w3.org/StyleSheets/TR/2021/cg-draft" rel="stylesheet">
   <meta content="Bikeshed version b7db7e507, updated Mon Dec 21 19:47:47 2026 -0800" name="generator">
   <link href="https://wicg.github.io/ua-client-hints/" rel="canonical">
-  <meta content="b6e796fbcf2697d61120213c1962c7fd7806b46c" name="revision">
+  <meta content="ffacc02bb06acce6d02171c4ec877c5453b3b140" name="revision">
   <meta content="dark light" name="color-scheme">
   <link href="https://www.w3.org/StyleSheets/TR/2021/dark.css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css">
 <style>/* Boilerplate: style-autolinks */
@@ -2123,7 +2123,7 @@ ossify on a few required strings.</p>
    <ul>
     <li data-md>
      <p>In order to avoid sites from barring unknown browsers from their allow lists, Chrome could send a
-UA set that includes an non-existent browser, and which varies once in a while.</p>
+UA set that includes a non-existent browser, and which varies once in a while.</p>
      <ul>
       <li data-md>
        <p><code>"Chrome"; v="73", "(Not;Browser"; v="12"</code></p>
@@ -2140,7 +2140,7 @@ engine and its version to that.</p>
 exact UA sniffing, Chrome might remove itself from the set entirely.</p>
      <ul>
       <li data-md>
-       <p><code>"(Not;Browser"; v="12", Chromium"; v="73"</code></p>
+       <p><code>"(Not;Browser"; v="12", "Chromium"; v="73"</code></p>
      </ul>
     <li data-md>
      <p>Browsers based on Chromium may use a similar UA string, but use their own brand as part of the

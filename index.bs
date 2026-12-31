@@ -1172,34 +1172,34 @@ The [=remote end steps=] given |command parameters| are:
 
  1. If |command parameters| [=map/contains=] "<code>contexts</code>":
 
-   1. Let |navigables| be the result of [=trying=] to
-      [=get valid top-level traversables by ids=] with
-      |command parameters|["<code>contexts</code>"].
+    1. Let |navigables| be the result of [=trying=] to
+        [=get valid top-level traversables by ids=] with
+        |command parameters|["<code>contexts</code>"].
 
-   1. For each |navigable| of |navigables|:
+    1. For each |navigable| of |navigables|:
 
-      1. If |emulated client hints| is null, [=map/remove=] |navigable|
-          [=emulated client hints=]'s [=emulated client hints per navigables=].
+        1. If |emulated client hints| is null, [=map/remove=] |navigable|
+            [=emulated client hints=]'s [=emulated client hints per navigables=].
 
-      1. Otherwise, [=map/set=] [=emulated client hints=]'s
-          [=emulated client hints per navigables=][|navigable|] to |emulated client hints|.
+        1. Otherwise, [=map/set=] [=emulated client hints=]'s
+            [=emulated client hints per navigables=][|navigable|] to |emulated client hints|.
 
-   1. Return [=success=] with data null.
+    1. Return [=success=] with data null.
 
  1. If |command parameters| [=map/contains=] "<code>userContexts</code>":
 
-   1. Let |user contexts| be the result of [=trying=] to [=get valid user contexts=]
-       with |command parameters|["<code>userContexts</code>"].
+    1. Let |user contexts| be the result of [=trying=] to [=get valid user contexts=]
+        with |command parameters|["<code>userContexts</code>"].
 
-   1. For each |user context| of |user contexts|:
+    1. For each |user context| of |user contexts|:
 
-      1. If |emulated client hints| is null, [=map/remove=] |user context| from
-          [=emulated client hints=]'s [=emulated client hints per user contexts=].
+        1. If |emulated client hints| is null, [=map/remove=] |user context| from
+            [=emulated client hints=]'s [=emulated client hints per user contexts=].
 
-      1. Otherwise, [=map/set=] [=emulated client hints=]'s
-         [=emulated client hints per user contexts=][|user context|] to |emulated client hints|.
+        1. Otherwise, [=map/set=] [=emulated client hints=]'s
+            [=emulated client hints per user contexts=][|user context|] to |emulated client hints|.
 
-   1. Return [=success=] with data null.
+    1. Return [=success=] with data null.
 
  1. [=map/Set=] [=emulated client hints=]'s [=default emulated client hints=] to
     |emulated client hints|.
